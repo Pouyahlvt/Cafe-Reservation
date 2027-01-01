@@ -1,36 +1,153 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ☕ Cafe Reservation
 
-## Getting Started
+A modern, full-stack cafe reservation platform built with **Next.js, TypeScript, Tailwind CSS, and PostgreSQL**.
 
-First, run the development server:
+Cafe Reservation provides an interactive experience where customers can explore the cafe, view its menu, select their preferred reservation details, and book a table through a streamlined reservation process.
+
+**[Live Demo](https://cafe-reservation-pouya.vercel.app/)** · **[GitHub Repository](https://github.com/Pouyahlvt/Cafe-Reservation)**
+
+---
+
+## 📸 Project Preview
+
+<!-- Replace the placeholder below with your project screenshot -->
+
+<div align="center">
+  <img src="public/screenshot/homepage.png" alt="Cafe Reservation Website Preview" width="100%" />
+</div>
+
+---
+
+## ✨ Features
+
+- **Online Reservations** — A complete table reservation experience.
+- **Email Verification** — Secure email verification using a six-digit OTP code.
+- **Interactive Table Selection** — Visual cafe floor plan for choosing a table.
+- **Guest Management** — Select the number of adults and children.
+- **Reservation Scheduling** — Choose your preferred reservation date and meal period.
+- **Database Integration** — Store and manage reservation information using PostgreSQL.
+- **Reservation Confirmation** — Confirmation flow with a unique reservation reference.
+- **Dynamic Menu** — Explore the cafe menu.
+- **Responsive Design** — Optimized for desktop, tablet, and mobile devices.
+- **Animations** — Smooth, interactive animations powered by GSAP.
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology      | Purpose         |
+| --------------- | --------------- |
+| Next.js 16      | React framework |
+| React 19        | UI development  |
+| TypeScript      | Type safety     |
+| Tailwind CSS 4  | Styling         |
+| GSAP            | Animations      |
+| Neon PostgreSQL | Database        |
+| Resend          | Email delivery  |
+| Lucide React    | Icons           |
+| Vercel          | Deployment      |
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Pouyahlvt/Cafe-Reservation.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Navigate to the project directory
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+cd Cafe-Reservation
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3. Install dependencies
 
-## Learn More
+```bash
+pnpm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 4. Configure environment variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Create a `.env.local` file in the root directory and add the required credentials:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```env
+DATABASE_URL=your_neon_database_url
+RESEND_API_KEY=your_resend_api_key
+```
 
-## Deploy on Vercel
+Make sure your Neon database is configured and your Resend API key is valid.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 5. Start the development server
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## 📁 Project Structure
+
+```text
+Cafe-Reservation/
+│
+├── public/              # Static assets and images
+│
+├── src/
+│   ├── app/             # Next.js App Router and pages
+│   ├── components/      # Reusable UI components
+│   └── lib/             # Database and utility logic
+│
+├── .env.local           # Environment variables
+├── package.json
+├── pnpm-lock.yaml
+├── next.config.ts
+└── README.md
+```
+
+---
+
+## 🎯 Project Goals
+
+This project was developed as a practical learning experience to strengthen my skills in modern frontend and full-stack development.
+
+Throughout its development, I focused on:
+
+- Building a complete user-facing reservation workflow.
+- Working with database integration and server-side functionality.
+- Implementing email-based verification.
+- Creating interactive and responsive interfaces.
+- Improving user experience through animations and thoughtful UI design.
+- Understanding how to build and deploy a production-oriented Next.js application.
+
+---
+
+## 🌐 Deployment
+
+The project is deployed on Vercel.
+
+**Live Website:**  
+https://cafe-reservation-pouya.vercel.app/
+
+---
+
+## 👨‍💻 Author
+
+**Pouya Halavat**
+
+Frontend Developer | Next.js | React | TypeScript
+
+- **GitHub:** [@Pouyahlvt](https://github.com/Pouyahlvt)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/pouya-halavat-phlvt/)
+
+---
+
+<p align="center">
+  Designed and developed with ☕ by Pouya Halavat
+</p>
